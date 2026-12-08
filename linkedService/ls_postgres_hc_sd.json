@@ -1,0 +1,11 @@
+{
+	"name": "ls_postgres_hc_sd",
+	"properties": {
+		"description": "This linked service helps to findout the correct key vault account where postgres password/secret are stored.",
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://kv-postgres-hc-sd.vault.azure.net/"
+		}
+	}
+}
