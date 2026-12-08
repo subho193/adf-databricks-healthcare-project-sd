@@ -1,0 +1,16 @@
+{
+	"name": "adf-hc-sd",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7f776fa9-4cdd-4643-990f-e371f5cca7ab",
+		"tenantId": "2905c308-e2f1-4841-82f2-2b8a06b550e1"
+	}
+}
