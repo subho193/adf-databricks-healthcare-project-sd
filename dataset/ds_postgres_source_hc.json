@@ -1,0 +1,12 @@
+{
+	"name": "ds_postgres_source_hc",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_postgres_sql_hc_sd",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}

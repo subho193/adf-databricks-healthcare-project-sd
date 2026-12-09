@@ -1,0 +1,34 @@
+{
+	"name": "ds_postgres_sink_hc",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_hc_sd",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"landing_container": {
+				"type": "string"
+			},
+			"landing_folder": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": {
+					"value": "@dataset().landing_folder",
+					"type": "Expression"
+				},
+				"fileSystem": {
+					"value": "@dataset().landing_container",
+					"type": "Expression"
+				}
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
